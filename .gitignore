@@ -1,0 +1,31 @@
+# Виртуальное окружение
+venv/
+env/
+ENV/
+
+# Переменные окружения
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# База данных
+*.db
+*.sqlite
+
+# Логи
+*.log
+
+# Alembic
+# Оставляем миграции, но игнорируем временные файлы
+
